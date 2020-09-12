@@ -1,0 +1,53 @@
+Suro, a Turo clone, is a application where users can rent cars from other users or list their own cars for rent. 
+
+### 1. Host on Heroku (9/21/20, 1 day)
+
+### 2. User Auth (9/22/20, 1 day)
+
+* Users can create a new account
+* Users can sign in and out
+* Users can use demo account to sign in
+* Some features restricted to signed-in users
+
+### 3. Car Index/Pages (9/25/20, 3 days)
+
+* Cars index page has cars listed and locations of cars(Google Maps API)
+* Car show page has pictures and details of car/rental
+* Car show page has booking form
+* Car show page has location (Google Maps API)
+
+4. Car Listing
+
+### 5. Bookings (9/28/20, 1 day)
+
+* Cars can be booked for one or more days 
+* Users can book cars, edit bookings, and cancel bookings (CRUD)
+* Users can view their bookings
+
+### 6. Car Search (9/29/20, 1 day)
+
+* All users can search for cars by availability and location
+* Users can further filter with other filters(price, make, model, etc.)
+
+### 7. Reviews (10/01/20, 2 days) 
+
+* Signed in Users can leave reviews for cars they have booked
+* Car owners can leave renter reviews for users 
+* Reviews have a rating (0 - 5) and a body
+* Cars have a rating (average of all ratings from reviews)
+* Users have a rating (average of all ratings from reviews)
+
+### 8. Production README (10/02/20, 1 day)
+
+### 9. BONUS Messaging
+
+* Users who are linked by bookings can message each other
+
+### 10. BONUS Categories 
+
+* Cars are grouped by categories and location on front page
+* Users can select categories to view filtered cars index page
+
+
+
+
