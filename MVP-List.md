@@ -16,20 +16,24 @@ Suro, a Turo clone, is a application where users can rent cars from other users 
 * Car show page has booking form
 * Car show page has location (Google Maps API)
 
-4. Car Listing
+### 4. Car Listing (9/28/20, 1 day)
 
-### 5. Bookings (9/28/20, 1 day)
+* Signed-in users can list cars via a form
+* Users can upload images of car on form
+* Users can edit or remove their car listings
+
+### 5. Bookings (9/29/20, 1 day)
 
 * Cars can be booked for one or more days 
 * Users can book cars, edit bookings, and cancel bookings (CRUD)
 * Users can view their bookings
 
-### 6. Car Search (9/29/20, 1 day)
+### 6. Car Search (9/30/20, 1 day)
 
 * All users can search for cars by availability and location
 * Users can further filter with other filters(price, make, model, etc.)
 
-### 7. Reviews (10/01/20, 2 days) 
+### 7. Reviews (10/02/20, 1.5 days) 
 
 * Signed in Users can leave reviews for cars they have booked
 * Car owners can leave renter reviews for users 
@@ -37,7 +41,7 @@ Suro, a Turo clone, is a application where users can rent cars from other users 
 * Cars have a rating (average of all ratings from reviews)
 * Users have a rating (average of all ratings from reviews)
 
-### 8. Production README (10/02/20, 1 day)
+### 8. Production README (10/02/20, .5 days)
 
 ### 9. BONUS Messaging
 
@@ -45,9 +49,7 @@ Suro, a Turo clone, is a application where users can rent cars from other users 
 
 ### 10. BONUS Categories 
 
-* Cars are grouped by categories and location on front page
-* Users can select categories to view filtered cars index page
-
-
-
+* Cars are grouped by select categories and locations on front page
+* Example: Classics (year < 2000), Convertibles(convertible: true), Tokyo(long in (tokyolong +- 5degrees) && lat in (tokyolat +- 5 degrees), etc...
+* Users can select category to view filtered cars index page
 
