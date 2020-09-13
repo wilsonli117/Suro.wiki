@@ -1,4 +1,4 @@
-Suro, a Turo clone, is a application where users can rent cars from other users or list their own cars for rent. 
+Suro, a Turo clone, is an application where users can rent cars from other users or list their own cars for rent. 
 
 ### 1. Host on Heroku (9/21/20, 1 day)
 
@@ -43,11 +43,17 @@ Suro, a Turo clone, is a application where users can rent cars from other users 
 
 ### 8. Production README (10/02/20, .5 days)
 
-### 9. BONUS Messaging
+### 9. BONUS User Profiles
+
+* Users have a profile page 
+* User profile page will have location, host reviews, and cars listed if host
+* User profile page will have guest reviews if not a host
+
+### 10. BONUS Messaging
 
 * Users who are linked by bookings can message each other
 
-### 10. BONUS Categories 
+### 11. BONUS Categories 
 
 * Cars are grouped by select categories and locations on front page
 * Example: Classics (year < 2000), Convertibles(convertible: true), Tokyo(long in (tokyolong +- 5degrees) && lat in (tokyolat +- 5 degrees), etc...
