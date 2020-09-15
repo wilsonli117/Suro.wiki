@@ -1,8 +1,8 @@
 ```
 {
   entities: {
-    cars: {
-       19: {
+     cars: {
+      19: {
            id: 19,
            ownerId: 1,
            longitude: -122.3423189,
@@ -21,22 +21,22 @@
            currentBookingIds: [29],
            reviewIDs: [9]
           }
-    features: {
-        8: {
+ features: {
+       8: {
            id: 8,
            name: "Automatic"
-           }
-       16: {
+          }
+      16: {
            id: 16,
            name: "Bluetooth"
-           }
-       20: {
+          }
+      20: {
            id: 20,
            name: "Convertible"
-           }
-              },
-    bookings: {
-       29: {
+          }
+           },
+ bookings: {
+      29: {
            id: 29,
            userId: 6,
            hostId: 1,
@@ -44,14 +44,14 @@
            start_date: "2020-09-15"
            end_date: "2020-09-16"
            totalPrice: 711
+          }
            }
-              }
   reviews: {
-           9: {
+       9: {
            id: 9,
            rating: 5,
            body: "This machine was FAST!"
-              }
+          }
            }
     users: {
        1: {
@@ -71,7 +71,16 @@
            carIDs: [ ],
            bookingIDs: [92], 
            reviewIDs: []
-    }
-
+         }
+        }
+       },
+    ui: {
+      modal: "sign-in"
+        },
+errors: {
+      session: ["Invalid Credentials", "Email must include @ symbol", "Password must be at least 6 characters"]
+      bookings: ["Those dates are not available for this vehicle"]
+        },
+      session: { currentUserId: 6 }
 }
 ```
