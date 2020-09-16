@@ -38,9 +38,9 @@
  bookings: {
       29: {
            id: 29,
-           userId: 6,
-           hostId: 1,
-           carId: 19,
+           userID: 6,
+           hostID: 1,
+           carID: 19,
            start_date: "2020-09-15"
            end_date: "2020-09-16"
            totalPrice: 711
@@ -49,6 +49,10 @@
   reviews: {
        9: {
            id: 9,
+           authorID: 2,
+           bookingID: 10,
+           carID: 19,
+           hostID: 1,
            rating: 5,
            body: "This machine was FAST!"
           }
