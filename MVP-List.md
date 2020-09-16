@@ -7,7 +7,7 @@ Suro, a Turo clone, is an application where users can rent cars from other users
 * Users can create a new account
 * Users can sign in and out
 * Users can use demo account to sign in
-* Some features restricted to signed-in users
+* Some features restricted to signed-in users (listing a car, making a booking, writing a review)
 
 ### 3. Car Index/Pages (9/25/20, 3 days)
 
@@ -19,7 +19,7 @@ Suro, a Turo clone, is an application where users can rent cars from other users
 ### 4. Car Listing (9/28/20, 1 day)
 
 * Signed-in users can list cars via a form
-* Users can upload images of car on form
+* Users can upload images of their car on the listing form 
 * Users can edit or remove their car listings
 
 ### 5. Bookings (9/29/20, 1 day)
@@ -30,13 +30,13 @@ Suro, a Turo clone, is an application where users can rent cars from other users
 
 ### 6. Car Search (9/30/20, 1 day)
 
-* All users can search for cars by availability and location
+* All users can search for cars by availability and location(Google Maps API, search will update as user moves map on car index page)
 * Users can further filter with other filters(price, make, model, etc.)
 
 ### 7. Reviews (10/02/20, 1.5 days) 
 
-* Signed in Users can leave reviews for cars they have booked
-* Car owners can leave renter reviews for users 
+* Signed in Users can leave reviews for cars they have booked after the start date of their booking
+* Car owners can leave renter reviews for users after the start date of their booking
 * Reviews have a rating (0 - 5) and a body
 * Cars have a rating (average of all ratings from reviews)
 * Users have a rating (average of all ratings from reviews)
