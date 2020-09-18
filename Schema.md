@@ -30,8 +30,8 @@
 | city        | string    | not null                       |
 | state       | string    | not null                       |
 | zip_code    | integer   | not null                       |
-| longitude   | float     | not null                       |
-| latitude    | float     | not null                       |
+| longitude   | float     | not null, indexed              |
+| latitude    | float     | not null, indexed              |
 | year        | integer   | not null                       |
 | make        | string    | not null                       |
 | model       | string    | not null                       |
@@ -45,6 +45,8 @@
 | updated_at  | datetime  | not null                       |
 
 * index on owner_id, foreign key
+* index on longitude
+* index on latitude
 * car belongs to an owner
 * car can have many bookings
 * car can have many reviews through bookings
@@ -81,6 +83,7 @@
 | id          | integer   | not null, primary key          |
 | user_id     | integer   | not null, indexed, foreign key |
 | car_id      | integer   | not null, indexed, foreign key |
+| status      | boolean   | not null                       | 
 | start_date  | date      | not null                       |
 | end_date    | date      | not null                       |
 | created_at  | datetime  | not null                       |
@@ -91,6 +94,7 @@
 * booking belongs to a user
 * booking belongs to a car
 * booking has a host through car
+* booking host must approve the booking
 
 ## reviews 
 
