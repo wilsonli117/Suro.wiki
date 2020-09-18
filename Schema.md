@@ -101,14 +101,14 @@
 | column name | data type | details                      |
 |-------------|-----------|------------------------------|
 | id          | integer   | not null, primary key        |
-| booking_id  | integer   | not null, index, foreign_key |
-| author_id   | integer   | not null, index, foreign_key |
+| reviewable_id  | integer   | not null, index, foreign_key |
+| reviewable_type   | string   | not null, index  |
+| author_id   | integer   | not null, index, foreign key |
 | rating      | integer   | not null                     |
 | body        | text      | not null                     |
 | created_at  | datetime  | not null                     |
 | updated_at  | datetime  | not null                     |
 
-* index on booking_id, foreign key
-* index on author_id, foreign key
-* review belongs to a booking
+* index on reviewable_id, foreign key (holds references to user and car tables through booking_id assocation)
+* index on reviewable_type (validated for inclusion in ["car" or "renter"])
 * review belongs to a user(author)
