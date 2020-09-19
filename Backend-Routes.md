@@ -8,8 +8,10 @@
 
 ### users
 
-* `GET /api/user/:id` - returns user information for host information and user profiles (user profiles are globally available)
+* `GET /api/users/:id` - returns user information for host information and user profiles (user profiles are globally available)
 * `POST /api/users` - sign up
+* `PATCH /api/users/:id` - edit user
+* `DELETE /api/users/:id` - delete user
 
 ### session 
 
