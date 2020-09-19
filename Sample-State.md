@@ -41,8 +41,8 @@
            userID: 6,
            hostID: 1,
            carID: 19,
-           start_date: "2020-09-15"
-           end_date: "2020-09-16"
+           startDate: "2020-09-15"
+           endDate: "2020-09-16"
            totalPrice: 711
           }
            }
@@ -62,18 +62,22 @@
            id: 1,
            email: "7rings@gmail.com",
            firstName: "Michael",
-           create_at: "Aug-2019",
-           carIDs: [1, 7, 91],
+           lastName: "Schumacher",
+           createAt: "Aug-2019",
+           carsOwnedIDs: [1, 7, 91],
            bookingIDs: [92],
+           bookingAsHostIDs: [92],
            reviewIDs: [3,7,9]
           },
        6: { 
            id: 6,
            email: "omsici@gmail.com",
            firstName: "Marc",
-           create_at: "Sept-2020",
-           carIDs: [ ],
+           lastName: "Sicilio",
+           createAt: "Sept-2020",
+           carsOwnedIDs: [ ],
            bookingIDs: [92], 
+           bookingAsHostIDs: [],
            reviewIDs: []
          }
         }
