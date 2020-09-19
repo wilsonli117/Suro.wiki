@@ -84,13 +84,15 @@
 | user_id     | integer   | not null, indexed, foreign key |
 | car_id      | integer   | not null, indexed, foreign key |
 | status      | boolean   | not null                       | 
-| start_date  | date      | not null                       |
-| end_date    | date      | not null                       |
+| start_date  | date      | not null, indexed              |
+| end_date    | date      | not null, indexed              |
 | created_at  | datetime  | not null                       |
 | updated_at  | datetime  | not null                       |
 
 * index on user_id, foreign key
 * index on car_id, foreign key
+* index on start_date
+* index on end_date
 * booking belongs to a user
 * booking belongs to a car
 * booking has a host through car
