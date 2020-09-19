@@ -38,6 +38,9 @@ The following routes, defined in `App`, will render components between `NavBar` 
     * `ReviewsComponent`
     * `ProfileCarItem` (if user has cars listed)
 
+* `/users/:id/edit`
+    * `UserEditForm` (will have a button that allows user to close account)
+
 * `/users/:id/bookings`
     * `BookingsIndex`
         * `BookingIndexItem`
