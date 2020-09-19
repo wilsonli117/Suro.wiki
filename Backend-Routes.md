@@ -29,9 +29,6 @@
 ### features
 
 * GET `/api/features/` - returns all features
-* POST `/api/features` - create a feature
-* UPDATE `/api/features/:id`- update a feature, can not update 'core' features
-* DELETE `/api/features/:id` - remove a feature, can not remove 'core' features
 
 ### bookings
 
