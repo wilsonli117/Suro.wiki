@@ -10,7 +10,7 @@
 | last_name       | string    | not null                  |
 | password_digest | string    | not null                  |
 | session_token   | string    | not null, indexed, unique |
-| create_at       | datetime  | not null                  |
+| created_at      | datetime  | not null                  |
 | updated_at      | datetime  | not null                  |
 
 * index on email, unique: true
